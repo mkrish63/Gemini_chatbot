@@ -25,7 +25,7 @@ cp .env.example .env
 Then edit `.env` and set your key:
 
 ```env
-GOOGLE_API_KEY=AIzaSyD9HYBoJHSr_dBUsT7MYOoQg2bp_HCOWZ8
+GOOGLE_API_KEY="your api "
 ```
 
 3. **Run the server**
